@@ -10,6 +10,7 @@ import '../styles/index.css'
 // TSX imports
 import Home from './Home.tsx'
 
+// Rendering element
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <Home />
