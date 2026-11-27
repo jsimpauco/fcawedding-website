@@ -3,11 +3,10 @@
 // Creating details module
 function Details() {
 
-    return (
-        <h1>TESTING NEW PAGE</h1>
-    )
+  return (
+    <h1>NEW PAGE</h1>
+  )
 
 }
 
-// Exporting function
-export default Details
+export default Details;
