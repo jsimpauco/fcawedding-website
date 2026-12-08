@@ -6,6 +6,7 @@ import { createRoot } from 'react-dom/client'
 
 // CSS imports
 import '../styles/index.css'
+import '../styles/home.css'
 
 // TSX imports
 import Home from './Home.tsx'

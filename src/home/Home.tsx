@@ -4,7 +4,10 @@
 function Home() {
 
   return (
-    <h1>TESTING</h1>
+
+    // Name
+    <h1 className={'names'}>Catherine & Fa'amanuia</h1>
+
   )
 
 }
