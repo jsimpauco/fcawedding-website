@@ -20,7 +20,7 @@ const Theme = createTheme({
           '&:hover': {
             color: 'var(--color-dark-brown)',
           },
-          '&:disabled': {
+          '&.Mui-disabled': {
             backgroundColor: 'var(--color-background)',
             color: 'var(--color-dark-brown)',
             textDecoration: 'underline',

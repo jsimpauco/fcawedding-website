@@ -39,7 +39,7 @@ export function Buttons({ currentPage }: ButtonProps) {
         return (
           <Button
             key={item.key}
-            variant={isCurrentPage ? undefined : 'text'}
+            variant={'text'}
             disabled={isCurrentPage}
             href={item.href}
             target={!isCurrentPage && item.external ? '_blank' : undefined}
