@@ -11,8 +11,6 @@ function Ceremony() {
     <ThemeProvider theme={Theme}>
       <CssBaseline />
 
-      <h1>Ceremony</h1>
-
       <Buttons currentPage='ceremony' />
 
 

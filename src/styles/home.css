@@ -9,12 +9,11 @@
   justify-content: center;
 }
 
-.centerHeading {
+.allText {
   text-align: center;
   color: var(--color-dark-brown);
 }
 
-.date {
-  text-align: center;
-  color: var(--color-dark-brown);
+.allText.date {
+  padding-bottom: 40px;
 }

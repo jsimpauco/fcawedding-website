@@ -24,6 +24,7 @@ const Theme = createTheme({
     // Buttons
     button: {
       fontFamily: 'Poppins',
+      fontSize: '20px',
     },
     // Headers
     h1: {
@@ -34,6 +35,7 @@ const Theme = createTheme({
     },
     subtitle1: {
       fontFamily: 'Poppins',
+      fontSize: '24px',
     }
   },
   components: {

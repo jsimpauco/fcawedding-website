@@ -13,15 +13,15 @@ function Home() {
 
       <Container maxWidth={false} className={'homeContainer'}>
 
-        <Typography variant={'h4'} className={'centerHeading'}>
+        <Typography variant={'h4'} className={'allText'}>
           The wedding of
         </Typography>
 
-        <Typography variant={'h1'} className={'centerHeading'}>
+        <Typography variant={'h1'} className={'allText'}>
           Catherine & Fa'amanuia
         </Typography>
 
-        <Typography variant={'subtitle1'} className={'date'}>
+        <Typography variant={'subtitle1'} className={'allText date'}>
           October 2, 2027
         </Typography>
 
