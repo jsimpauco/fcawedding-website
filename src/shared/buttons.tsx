@@ -41,9 +41,9 @@ export function Buttons({ currentPage }: ButtonProps) {
             key={item.key}
             variant={isCurrentPage ? undefined : 'text'}
             disabled={isCurrentPage}
-            href={!isCurrentPage ? item.href : undefined}
-            target={item.external ? '_blank' : undefined}
-            rel={item.external ? 'noopener noreferrer' : undefined}
+            href={item.href}
+            target={!isCurrentPage && item.external ? '_blank' : undefined}
+            rel={!isCurrentPage && item.external ? 'noopener noreferrer' : undefined}
           >
             {item.label}
           </Button>
