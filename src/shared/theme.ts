@@ -24,18 +24,20 @@ const Theme = createTheme({
     // Buttons
     button: {
       fontFamily: 'Poppins',
-      fontSize: '20px',
+      fontSize: '1.25rem',
     },
     // Headers
     h1: {
       fontFamily: 'Parisienne',
+      fontSize: '6rem',
     },
     h4: {
       fontFamily: 'Parisienne',
+      fontSize: '2.1rem',
     },
     subtitle1: {
       fontFamily: 'Poppins',
-      fontSize: '24px',
+      fontSize: '1.5rem',
     }
   },
   components: {
