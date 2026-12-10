@@ -1,8 +1,13 @@
 @import url('variables.css');
 
+/* OVERALL CSS */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  background-color: var(--color-background);
+}
+
+/* BUTTONS CSS */
+.buttons {
+  justify-content: center;
 }

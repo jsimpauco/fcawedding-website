@@ -10,7 +10,7 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
-        details: resolve(__dirname, 'details.html'),
+        ceremony: resolve(__dirname, 'ceremony.html'),
       }
     }
   }

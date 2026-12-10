@@ -8,11 +8,11 @@ import { createRoot } from 'react-dom/client'
 import '../styles/index.css'
 
 // TSX imports
-import Details from './Details.tsx'
+import Ceremony from './Ceremony.tsx'
 
 // Rendering element
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Details />
+    <Ceremony />
   </StrictMode>,
 )

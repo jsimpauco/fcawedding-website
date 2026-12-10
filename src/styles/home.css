@@ -1,5 +1,13 @@
 /* CSS File for Home */
 
-.names {
+@import url('variables.css');
 
+.centerHeading {
+  text-align: center;
+  color: var(--color-dark-brown);
+}
+
+.date {
+  text-align: center;
+  color: var(--color-dark-brown);
 }
