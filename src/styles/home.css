@@ -2,6 +2,13 @@
 
 @import url('variables.css');
 
+.homeContainer {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .centerHeading {
   text-align: center;
   color: var(--color-dark-brown);

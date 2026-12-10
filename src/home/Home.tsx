@@ -1,5 +1,5 @@
 // Imports
-import { ThemeProvider, CssBaseline, Box, Container } from "@mui/material";
+import { ThemeProvider, CssBaseline, Container, Typography } from "@mui/material";
 import { Buttons } from "../shared/buttons.tsx";
 import Theme from "../shared/theme.ts";
 
@@ -11,19 +11,19 @@ function Home() {
     <ThemeProvider theme={Theme}>
       <CssBaseline />
 
-      <Container maxWidth={false}>
+      <Container maxWidth={false} className={'homeContainer'}>
 
-        <h2 className={'centerHeading'}>
+        <Typography variant={'h4'} className={'centerHeading'}>
           The wedding of
-        </h2>
+        </Typography>
 
-        <h1 className={'centerHeading'}>
+        <Typography variant={'h1'} className={'centerHeading'}>
           Catherine & Fa'amanuia
-        </h1>
+        </Typography>
 
-        <Box className={'date'}>
+        <Typography variant={'subtitle1'} className={'date'}>
           October 2, 2027
-        </Box>
+        </Typography>
 
         <Buttons currentPage='home'/>
 
